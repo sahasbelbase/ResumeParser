@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large libraries / models
+*.dll
+*.lib
+*.so
+*.bin
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.whl
+
+# SpaCy models
+en_core_web_*/
